@@ -6,7 +6,7 @@
 
 Crio projetos web e aprendo construindo soluções do front ao back.
 
-[Portfólio](https://github.com/larissakcarvalho/portfolio-simples) · [Contato](mailto:larissak.decarvalho@gmail.com)
+[Portfólio](https://github.com/larissakcarvalho/larissakcarvalho) · [Contato](mailto:larissak.decarvalho@gmail.com)
 
 </div>
 
