@@ -6,7 +6,7 @@
 
 Crio aplicações web completas, da interface à integração com APIs.
 
-[Projetos](#projetos-em-destaque) · [Instagram](https://instagram.com/dev.larissakcarvalho) · [Contato](mailto:larissak.decarvalho@gmail.com)
+[Projetos](#projetos-em-destaque) · [LinkedIn](https://www.linkedin.com/in/larissa-carvalho-b77b4a1a2) · [Instagram](https://instagram.com/dev.larissakcarvalho) · [Contato](mailto:larissak.decarvalho@gmail.com)
 
 </div>
 
@@ -22,7 +22,7 @@ Trabalho com JavaScript, React, Node.js e bancos de dados relacionais. Busco opo
 
 ### 🔎 Match Vagas
 
-Aplicação web para buscar oportunidades em 11 fontes públicas, incluindo vagas brasileiras da Adzuna, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil — com currículo anexado, ranking por compatibilidade e tags de busca geradas do currículo.
+Aplicação web para buscar oportunidades em 11 fontes públicas, incluindo vagas brasileiras da Adzuna, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil — com currículo anexado, ranking por compatibilidade, tags de busca geradas do currículo, plano de estudos, carta de apresentação e acessibilidade para todos os tipos de deficiência.
 
 **[▶ Testar o Match Vagas](https://match-vagas-tau.vercel.app)**
 
