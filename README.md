@@ -8,6 +8,12 @@ Crio aplicações web completas, da interface à integração com APIs.
 
 [Projetos](#projetos-em-destaque) · [LinkedIn](https://www.linkedin.com/in/larissa-carvalho-b77b4a1a2) · [Instagram](https://instagram.com/dev.larissakcarvalho) · [Contato](mailto:larissak.decarvalho@gmail.com)
 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
 </div>
 
 ## Sobre mim
@@ -17,6 +23,10 @@ Sou desenvolvedora Full Stack recém-formada, do Ceará. Gosto de resolver probl
 Trabalho com JavaScript, React, Node.js e bancos de dados relacionais. Busco oportunidades profissionais e projetos freelance.
 
 📍 Ceará, Brasil
+
+## O que busco
+
+Minha primeira oportunidade como desenvolvedora júnior ou estágio em desenvolvimento, em regime remoto ou híbrido. Sou baseada no Ceará (Fortaleza e região) e aberta a projetos que me permitam crescer construindo produtos reais.
 
 ## Formação
 
