@@ -6,7 +6,7 @@
 
 Crio aplicações web completas, da interface à integração com APIs.
 
-[Projetos](#projetos-em-destaque) · [Contato](mailto:larissak.decarvalho@gmail.com)
+[Projetos](#projetos-em-destaque) · [Instagram](https://instagram.com/dev.larissakcarvalho) · [Contato](mailto:larissak.decarvalho@gmail.com)
 
 </div>
 
