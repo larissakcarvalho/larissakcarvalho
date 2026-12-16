@@ -60,6 +60,18 @@ Loja virtual demonstrativa integrada de ponta a ponta: o frontend em React conso
 
 **Minha contribuição:** O frontend partiu de um projeto-base da Digital College. Desenvolvi a aplicação da loja, a navegação e o catálogo responsivos, a API REST e a integração completa entre frontend, API e banco de dados na nuvem (deploy serverless, variáveis de ambiente, conexão segura com TLS, migrations e seed). Cadastro, pedidos e pagamentos são demonstrativos; não há checkout real.
 
+### 🛡️ BuildCerta WR
+
+Assistente de builds do Wild Rift feito para ajudar quem está começando no jogo: escolha seu campeão, a rota, as equipes 5v5 e o modo de jogo (Normal, Ranqueada com sugestão de ban e ARAM com fluxo próprio) e receba a ordem de compra explicada em linguagem simples. São 144 campeões e todas as rotas, com retratos e ícones oficiais, preços dos itens, modo rápido, glossário para iniciantes, favoritos, compartilhamento de build e leitura de print da tela de carregamento — PWA que funciona offline, acessível e com dados versionados por patch.
+
+**[▶ Abrir o BuildCerta WR](https://buildcerta-wr.vercel.app)**
+
+**Código-fonte:** [Acessar projeto](https://github.com/larissakcarvalho/buildcerta-wr)
+
+**Tecnologias:** React, Vite, JavaScript, PWA e Vercel.
+
+*Projeto de fã, sem afiliação com a Riot Games.*
+
 ## Tecnologias
 
 **Frontend:** HTML, CSS, JavaScript, React, Vite e design responsivo.
