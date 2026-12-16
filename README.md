@@ -24,6 +24,8 @@ Trabalho com JavaScript, React, Node.js e bancos de dados relacionais. Busco opo
 
 Aplicação web para buscar oportunidades em seis fontes públicas, incluindo vagas brasileiras da Adzuna, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil — com currículo anexado, ranking por compatibilidade e tags de busca geradas do currículo.
 
+**[▶ Testar o Match Vagas](https://match-vagas-tau.vercel.app)**
+
 **Código-fonte:** [Acessar projeto](https://github.com/larissakcarvalho/match-vagas)
 
 **Tecnologias:** React, Vite, JavaScript, Node.js e Vercel.
