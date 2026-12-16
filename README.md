@@ -20,9 +20,9 @@ Trabalho com JavaScript, React, Node.js e bancos de dados relacionais. Busco opo
 
 ## Projetos em destaque
 
-### 🔎 Trilha de Vagas
+### 🔎 Match Vagas
 
-Aplicação web para buscar oportunidades em seis fontes públicas, incluindo vagas brasileiras da Adzuna, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil.
+Aplicação web para buscar oportunidades em seis fontes públicas, incluindo vagas brasileiras da Adzuna, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil — com currículo anexado, ranking por compatibilidade e tags de busca geradas do currículo.
 
 **Código-fonte:** [Acessar projeto](https://github.com/larissakcarvalho/refina-vagas)
 
