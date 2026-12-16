@@ -2,19 +2,19 @@
 
 # Olá, eu sou a Larissa! 👋
 
-### Desenvolvedora web em formação | Frontend e Backend
+### Desenvolvedora Full Stack | React, Node.js e APIs REST
 
-Crio projetos web e aprendo construindo soluções do front ao back.
+Crio aplicações web completas, da interface à integração com APIs.
 
-[Portfólio](https://github.com/larissakcarvalho/larissakcarvalho) · [Contato](mailto:larissak.decarvalho@gmail.com)
+[Projetos](#projetos-em-destaque) · [Contato](mailto:larissak.decarvalho@gmail.com)
 
 </div>
 
 ## Sobre mim
 
-Sou estudante de desenvolvimento web, interessada em criar experiências digitais funcionais. Gosto de resolver problemas e acompanhar um projeto da interface à integração com APIs.
+Sou desenvolvedora Full Stack recém-formada, do Ceará. Gosto de resolver problemas e acompanhar um projeto da interface ao backend: modelar os dados, construir a API e entregar uma experiência funcional para quem usa.
 
-No momento, estou aprofundando meus conhecimentos em JavaScript, React, Node.js e bancos de dados relacionais. Busco oportunidades profissionais e projetos freelance.
+Trabalho com JavaScript, React, Node.js e bancos de dados relacionais. Busco oportunidades profissionais e projetos freelance.
 
 📍 Ceará, Brasil
 
@@ -51,8 +51,6 @@ Loja virtual demonstrativa, com catálogo responsivo e integração com uma API 
 **Ferramentas:** Git, GitHub, Jest, Swagger e Vercel.
 
 ## Mais projetos
-
-**Portfólio pessoal:** [Ver projeto](https://github.com/larissakcarvalho/portfolio-simples) — página pessoal criada com HTML e CSS.
 
 **Outros repositórios:** [Explorar projetos](https://github.com/larissakcarvalho?tab=repositories) — estudos, experimentos e projetos em andamento.
 
