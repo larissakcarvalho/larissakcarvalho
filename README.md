@@ -48,17 +48,17 @@ Aplicação web para buscar oportunidades em 11 fontes públicas, incluindo vaga
 
 ### 🛍️ Digital Store
 
-Loja virtual demonstrativa, com catálogo responsivo e integração com uma API própria.
+Loja virtual demonstrativa integrada de ponta a ponta: o frontend em React consome uma API própria em Node.js e Express (serverless na Vercel), que lê os produtos de um banco MySQL na nuvem (TiDB Cloud) — catálogo conectado à API, com produtos reais vindos do banco.
 
 **Aplicação:** [Abrir loja](https://frontend-projeto-scne.vercel.app)
 
 **Frontend:** [Ver código](https://github.com/larissakcarvalho/digital-store-frontend)
 
-**API:** [Ver código](https://github.com/larissakcarvalho/digital-store-api) · [Documentação](https://store-backend-projeto.vercel.app/api-docs)
+**API:** [Ver código](https://github.com/larissakcarvalho/digital-store-api) · [Documentação](https://backend-store-projeto.vercel.app/api-docs)
 
-**Tecnologias:** React, Vite, JavaScript, Node.js, Express, MySQL e Sequelize.
+**Tecnologias:** React, Vite, JavaScript, Node.js, Express, MySQL (TiDB Cloud), Sequelize, Swagger e Vercel.
 
-**Minha contribuição:** O frontend partiu de um projeto-base da Digital College. Desenvolvi a aplicação da loja, a navegação e o catálogo responsivos, além da integração de leitura com a API. Cadastro, pedidos e pagamentos são demonstrativos; não há checkout real.
+**Minha contribuição:** O frontend partiu de um projeto-base da Digital College. Desenvolvi a aplicação da loja, a navegação e o catálogo responsivos, a API REST e a integração completa entre frontend, API e banco de dados na nuvem (deploy serverless, variáveis de ambiente, conexão segura com TLS, migrations e seed). Cadastro, pedidos e pagamentos são demonstrativos; não há checkout real.
 
 ## Tecnologias
 
