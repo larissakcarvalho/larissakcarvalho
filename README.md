@@ -22,7 +22,7 @@ Trabalho com JavaScript, React, Node.js e bancos de dados relacionais. Busco opo
 
 ### 🔎 Match Vagas
 
-Aplicação web para buscar oportunidades em seis fontes públicas, incluindo vagas brasileiras da Adzuna, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil — com currículo anexado, ranking por compatibilidade e tags de busca geradas do currículo.
+Aplicação web para buscar oportunidades em 11 fontes públicas, incluindo vagas brasileiras da Adzuna, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil — com currículo anexado, ranking por compatibilidade e tags de busca geradas do currículo.
 
 **[▶ Testar o Match Vagas](https://match-vagas-tau.vercel.app)**
 
@@ -36,9 +36,9 @@ Loja virtual demonstrativa, com catálogo responsivo e integração com uma API 
 
 **Aplicação:** [Abrir loja](https://frontend-projeto-scne.vercel.app)
 
-**Frontend:** [Ver código](https://github.com/larissakcarvalho/frontend-projeto)
+**Frontend:** [Ver código](https://github.com/larissakcarvalho/digital-store-frontend)
 
-**API:** [Ver código](https://github.com/larissakcarvalho/store-backend-projeto) · [Documentação](https://store-backend-projeto.vercel.app/api-docs)
+**API:** [Ver código](https://github.com/larissakcarvalho/digital-store-api) · [Documentação](https://store-backend-projeto.vercel.app/api-docs)
 
 **Tecnologias:** React, Vite, JavaScript, Node.js, Express, MySQL e Sequelize.
 
