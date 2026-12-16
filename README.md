@@ -18,6 +18,12 @@ Trabalho com JavaScript, React, Node.js e bancos de dados relacionais. Busco opo
 
 📍 Ceará, Brasil
 
+## Formação
+
+- 🎓 **Formação Intensiva em Desenvolvimento Web Full-Stack** — Projeto Geração Tech 4.0 (concluída)
+- 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** — Estácio (em andamento, início em agosto de 2025, previsão de conclusão em julho de 2028)
+- 🎓 **Google IT Support Professional Certificate** — Certificado Profissional de Suporte de TI do Google
+
 ## Projetos em destaque
 
 ### 🔎 Match Vagas
