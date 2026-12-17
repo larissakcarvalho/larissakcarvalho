@@ -26,7 +26,7 @@ Trabalho com JavaScript, React, Node.js e bancos de dados relacionais. Busco opo
 
 ## O que busco
 
-Minha primeira oportunidade como desenvolvedora júnior ou estágio em desenvolvimento, em regime remoto ou híbrido. Sou baseada em Jaguaruana/CE, aberta a trabalho remoto ou híbrido na região ou em Fortaleza, e a projetos que me permitam crescer construindo produtos reais.
+Minha primeira oportunidade como desenvolvedora júnior ou estágio em desenvolvimento, em regime somente remoto. Sou baseada em Jaguaruana/CE, aberta a trabalho somente remoto e a projetos que me permitam crescer construindo produtos reais.
 
 ## Formação
 
