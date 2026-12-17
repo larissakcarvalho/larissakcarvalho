@@ -22,11 +22,11 @@ Sou desenvolvedora Full Stack recém-formada, do Ceará. Gosto de resolver probl
 
 Trabalho com JavaScript, React, Node.js e bancos de dados relacionais. Busco oportunidades profissionais e projetos freelance.
 
-📍 Ceará, Brasil
+📍 Jaguaruana, Ceará, Brasil
 
 ## O que busco
 
-Minha primeira oportunidade como desenvolvedora júnior ou estágio em desenvolvimento, em regime remoto ou híbrido. Sou baseada no Ceará (Fortaleza e região) e aberta a projetos que me permitam crescer construindo produtos reais.
+Minha primeira oportunidade como desenvolvedora júnior ou estágio em desenvolvimento, em regime remoto ou híbrido. Sou baseada em Jaguaruana/CE, aberta a trabalho remoto ou híbrido na região ou em Fortaleza, e a projetos que me permitam crescer construindo produtos reais.
 
 ## Formação
 
@@ -90,4 +90,12 @@ Tenho interesse em oportunidades, freelas e boas ideias de projeto.
 
 [Entre em contato por e-mail](mailto:larissak.decarvalho@gmail.com)
 
-<br>
+---
+
+<div align="center">
+
+© 2026 Larissa Carvalho · Jaguaruana/CE
+
+[GitHub](https://github.com/larissakcarvalho) · [LinkedIn](https://www.linkedin.com/in/larissa-carvalho-b77b4a1a2) · [Instagram](https://instagram.com/dev.larissakcarvalho) · [E-mail](mailto:larissak.decarvalho@gmail.com) · [Portfólio](https://muse.ai/s/site-portfolio-pessoal-xmxe6xwxaxixg8emxo/tltco81BxSHwxtWLnH7hP29PLrcnF0A7_-RHNXl0rl8)
+
+</div>
