@@ -4,7 +4,7 @@
 
 # Olá, eu sou a Larissa! 👋
 
-### Desenvolvedora Full Stack | React, Node.js e APIs REST
+### Desenvolvedora Full Stack Júnior | React, Node.js e APIs REST
 
 Crio aplicações web completas, da interface à integração com APIs.
 
@@ -21,23 +21,25 @@ Crio aplicações web completas, da interface à integração com APIs.
 <!-- Sobre mim: resumo curto e honesto; cidade é Jaguaruana/CE (não Fortaleza). -->
 ## Sobre mim
 
-Sou desenvolvedora Full Stack recém-formada, do Ceará. Gosto de resolver problemas e acompanhar um projeto da interface ao backend: modelar os dados, construir a API e entregar uma experiência funcional para quem usa.
+Sou desenvolvedora Full Stack Júnior, de Jaguaruana/CE. Concluí a Formação Intensiva em Desenvolvimento Web Full-Stack (Projeto Geração Tech 4.0/IEL-CE, 192h) em 2026 e o Google IT Support Professional Certificate (via Coursera) em novembro de 2026. Atualmente curso o Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS) na Estácio, em formato EAD, com previsão de conclusão em julho de 2028 — ou seja, a graduação ainda está em curso.
 
-Trabalho com JavaScript, React, Node.js e bancos de dados relacionais. Busco oportunidades profissionais e projetos freelance.
+Gosto de resolver problemas e acompanhar um projeto da interface ao backend: modelar os dados, construir a API e entregar uma experiência funcional para quem usa.
+
+Trabalho com React, Node.js, JavaScript, Express, APIs REST, MySQL, HTML, CSS, Git e GitHub. Busco oportunidades profissionais e projetos freelance, somente em regime remoto.
 
 📍 Jaguaruana, Ceará, Brasil
 
 <!-- O que busco: deixar explícito o regime somente remoto, para filtrar propostas incompatíveis. -->
 ## O que busco
 
-Minha primeira oportunidade como desenvolvedora júnior ou estágio em desenvolvimento, em regime somente remoto. Sou baseada em Jaguaruana/CE, aberta a trabalho somente remoto e a projetos que me permitam crescer construindo produtos reais.
+Minha primeira oportunidade como desenvolvedora Full Stack Júnior, estágio em desenvolvimento ou suporte técnico, em regime somente remoto. Sou baseada em Jaguaruana/CE e busco projetos que me permitam crescer construindo produtos reais e apoiando quem usa tecnologia no dia a dia.
 
 <!-- Formação: manter datas e situação (concluída/em andamento) sempre atualizadas. -->
 ## Formação
 
-- 🎓 **Formação Intensiva em Desenvolvimento Web Full-Stack** — Projeto Geração Tech 4.0 (concluída)
-- 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** — Estácio (em andamento, início em agosto de 2025, previsão de conclusão em julho de 2028)
-- 🎓 **Google IT Support Professional Certificate** — Certificado Profissional de Suporte de TI do Google
+- 🎓 **Formação Intensiva em Desenvolvimento Web Full-Stack** — Projeto Geração Tech 4.0/IEL-CE, 192h (concluída em 2026)
+- 🎓 **Google IT Support Professional Certificate** — Certificado Profissional de Suporte de TI do Google, via Coursera (concluído em novembro de 2026)
+- 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** — Estácio, EAD (em curso, início em agosto de 2025, previsão de conclusão em julho de 2028)
 
 <!-- Projetos em destaque: cada projeto segue o mesmo padrão — descrição, link para testar, código-fonte e tecnologias — para facilitar a leitura de recrutadores. -->
 ## Projetos em destaque
@@ -71,7 +73,7 @@ Loja virtual demonstrativa integrada de ponta a ponta: o frontend em React conso
 <!-- BuildCerta WR: projeto de fã, sem afiliação com a Riot Games; manter esse aviso sempre visível. -->
 ### 🛡️ BuildCerta WR
 
-Assistente de builds do Wild Rift feito para ajudar quem está começando no jogo: escolha seu campeão, a rota, as equipes 5v5 e o modo de jogo (Normal, Ranqueada com sugestão de ban e ARAM com fluxo próprio) e receba a ordem de compra explicada em linguagem simples. São 144 campeões e todas as rotas, com retratos e ícones oficiais, preços dos itens, modo rápido, glossário para iniciantes, favoritos, compartilhamento de build e leitura de print da tela de carregamento — PWA que funciona offline, acessível e com dados versionados por patch.
+Assistente de builds do Wild Rift feito para ajudar quem está começando no jogo: escolha seu campeão, a rota, as equipes 5v5 e o modo de jogo (Normal, Ranqueada com sugestão de ban e ARAM com fluxo próprio) e receba a ordem de compra explicada em linguagem simples. São 144 campeões e todas as rotas, com tutorial de Rotas para quem está aprendendo onde cada função joga, retratos e ícones oficiais, preços dos itens, modo rápido, glossário para iniciantes, favoritos, compartilhamento de build e leitura de print da tela de carregamento — PWA que funciona offline, acessível, com dados versionados por patch e 83 testes automatizados.
 
 **[▶ Abrir o BuildCerta WR](https://buildcerta-wr.vercel.app)**
 
@@ -84,11 +86,7 @@ Assistente de builds do Wild Rift feito para ajudar quem está começando no jog
 <!-- Tecnologias: listar só o que é usado de verdade nos projetos; não inflar a stack. -->
 ## Tecnologias
 
-**Frontend:** HTML, CSS, JavaScript, React, Vite e design responsivo.
-
-**Backend:** Node.js, Express, MySQL, Sequelize, API REST e JWT.
-
-**Ferramentas:** Git, GitHub, Jest, Swagger e Vercel.
+React, Node.js, JavaScript, Express, APIs REST, MySQL, HTML, CSS, Git e GitHub.
 
 <!-- Mais projetos: link para a lista completa de repositórios públicos. -->
 ## Mais projetos
