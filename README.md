@@ -1,3 +1,5 @@
+<!-- Manutenção: este é o README do perfil (repo larissakcarvalho/larissakcarvalho); ele aparece na página inicial do GitHub. Comentários HTML como este não são exibidos para visitantes — servem só para quem edita o arquivo. -->
+<!-- Cabeçalho centralizado: nome, título profissional, links principais e selos (badges) das tecnologias centrais. Ao trocar um link aqui, confira também o rodapé, que repete os contatos. -->
 <div align="center">
 
 # Olá, eu sou a Larissa! 👋
@@ -16,6 +18,7 @@ Crio aplicações web completas, da interface à integração com APIs.
 
 </div>
 
+<!-- Sobre mim: resumo curto e honesto; cidade é Jaguaruana/CE (não Fortaleza). -->
 ## Sobre mim
 
 Sou desenvolvedora Full Stack recém-formada, do Ceará. Gosto de resolver problemas e acompanhar um projeto da interface ao backend: modelar os dados, construir a API e entregar uma experiência funcional para quem usa.
@@ -24,18 +27,22 @@ Trabalho com JavaScript, React, Node.js e bancos de dados relacionais. Busco opo
 
 📍 Jaguaruana, Ceará, Brasil
 
+<!-- O que busco: deixar explícito o regime somente remoto, para filtrar propostas incompatíveis. -->
 ## O que busco
 
 Minha primeira oportunidade como desenvolvedora júnior ou estágio em desenvolvimento, em regime somente remoto. Sou baseada em Jaguaruana/CE, aberta a trabalho somente remoto e a projetos que me permitam crescer construindo produtos reais.
 
+<!-- Formação: manter datas e situação (concluída/em andamento) sempre atualizadas. -->
 ## Formação
 
 - 🎓 **Formação Intensiva em Desenvolvimento Web Full-Stack** — Projeto Geração Tech 4.0 (concluída)
 - 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** — Estácio (em andamento, início em agosto de 2025, previsão de conclusão em julho de 2028)
 - 🎓 **Google IT Support Professional Certificate** — Certificado Profissional de Suporte de TI do Google
 
+<!-- Projetos em destaque: cada projeto segue o mesmo padrão — descrição, link para testar, código-fonte e tecnologias — para facilitar a leitura de recrutadores. -->
 ## Projetos em destaque
 
+<!-- Match Vagas: projeto próprio; o número de fontes (11) deve acompanhar o app se mudar. -->
 ### 🔎 Match Vagas
 
 Aplicação web para buscar oportunidades em 11 fontes públicas, incluindo vagas brasileiras da Adzuna, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil — com currículo anexado, ranking por compatibilidade, tags de busca geradas do currículo, plano de estudos, carta de apresentação e acessibilidade para todos os tipos de deficiência.
@@ -46,6 +53,7 @@ Aplicação web para buscar oportunidades em 11 fontes públicas, incluindo vaga
 
 **Tecnologias:** React, Vite, JavaScript, Node.js e Vercel.
 
+<!-- Digital Store: deixar claro que o frontend partiu de base da Digital College e que cadastro/pedidos/pagamentos são demonstrativos, sem checkout real. -->
 ### 🛍️ Digital Store
 
 Loja virtual demonstrativa integrada de ponta a ponta: o frontend em React consome uma API própria em Node.js e Express (serverless na Vercel), que lê os produtos de um banco MySQL na nuvem (TiDB Cloud) — catálogo conectado à API, com produtos reais vindos do banco.
@@ -60,6 +68,7 @@ Loja virtual demonstrativa integrada de ponta a ponta: o frontend em React conso
 
 **Minha contribuição:** O frontend partiu de um projeto-base da Digital College. Desenvolvi a aplicação da loja, a navegação e o catálogo responsivos, a API REST e a integração completa entre frontend, API e banco de dados na nuvem (deploy serverless, variáveis de ambiente, conexão segura com TLS, migrations e seed). Cadastro, pedidos e pagamentos são demonstrativos; não há checkout real.
 
+<!-- BuildCerta WR: projeto de fã, sem afiliação com a Riot Games; manter esse aviso sempre visível. -->
 ### 🛡️ BuildCerta WR
 
 Assistente de builds do Wild Rift feito para ajudar quem está começando no jogo: escolha seu campeão, a rota, as equipes 5v5 e o modo de jogo (Normal, Ranqueada com sugestão de ban e ARAM com fluxo próprio) e receba a ordem de compra explicada em linguagem simples. São 144 campeões e todas as rotas, com retratos e ícones oficiais, preços dos itens, modo rápido, glossário para iniciantes, favoritos, compartilhamento de build e leitura de print da tela de carregamento — PWA que funciona offline, acessível e com dados versionados por patch.
@@ -72,6 +81,7 @@ Assistente de builds do Wild Rift feito para ajudar quem está começando no jog
 
 *Projeto de fã, sem afiliação com a Riot Games.*
 
+<!-- Tecnologias: listar só o que é usado de verdade nos projetos; não inflar a stack. -->
 ## Tecnologias
 
 **Frontend:** HTML, CSS, JavaScript, React, Vite e design responsivo.
@@ -80,16 +90,19 @@ Assistente de builds do Wild Rift feito para ajudar quem está começando no jog
 
 **Ferramentas:** Git, GitHub, Jest, Swagger e Vercel.
 
+<!-- Mais projetos: link para a lista completa de repositórios públicos. -->
 ## Mais projetos
 
 **Outros repositórios:** [Explorar projetos](https://github.com/larissakcarvalho?tab=repositories) — estudos, experimentos e projetos em andamento.
 
+<!-- Contato: e-mail é o canal principal; manter igual ao cabeçalho e ao rodapé. -->
 ## Vamos conversar?
 
 Tenho interesse em oportunidades, freelas e boas ideias de projeto.
 
 [Entre em contato por e-mail](mailto:larissak.decarvalho@gmail.com)
 
+<!-- Rodapé assinado: ano, nome, cidade e contatos repetidos para fechar a página. -->
 ---
 
 <div align="center">
