@@ -46,10 +46,12 @@ Minha primeira oportunidade como desenvolvedora Full Stack Júnior, estágio em 
 <!-- Projetos em destaque: cada projeto segue o mesmo padrão — descrição, link para testar, código-fonte e tecnologias — para facilitar a leitura de recrutadores. -->
 ## Projetos em destaque
 
-<!-- Match Vagas: projeto próprio em TypeScript ponta a ponta com Next.js 16 (App Router); o número de fontes (11), de testes (157) e as rotas públicas devem acompanhar o app se mudarem. -->
+<!-- Match Vagas: projeto próprio em TypeScript ponta a ponta com Next.js 16 (App Router); o número de fontes (14, incluindo as páginas oficiais de 24 empresas), de testes (194) e as rotas públicas devem acompanhar o app se mudarem. -->
 ### 🔎 Match Vagas
 
-Aplicação web para buscar oportunidades em 11 fontes públicas, incluindo vagas brasileiras da Adzuna, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil — com currículo anexado, ranking por compatibilidade, tags de busca geradas do currículo, plano de estudos, carta de apresentação e acessibilidade para todos os tipos de deficiência. Migrei o projeto para TypeScript de ponta a ponta com Next.js 16 (App Router): landing pública, páginas /como-funciona e /privacidade, route handlers no servidor e o app rodando no cliente em /app, para os dados pessoais ficarem no navegador de quem usa. São 157 testes automatizados.
+Aplicação web para buscar oportunidades em 14 fontes públicas — incluindo vagas brasileiras da Adzuna, as páginas oficiais de carreiras de 24 empresas consultadas direto nos ATS públicos de cada uma e projetos freelance do 99Freelas e do Guru —, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil, com currículo anexado, ranking por compatibilidade com score explicado, tags de busca geradas do currículo, plano de estudos, carta de apresentação, tracker de candidaturas, alerta de vagas novas e acessibilidade para todos os tipos de deficiência. Tem IA local opcional no navegador (modelo aberto Qwen2.5-0.5B via Transformers.js, baixado só quando a pessoa pede), sem enviar dados para servidor. Migrei o projeto para TypeScript de ponta a ponta com Next.js 16 (App Router): landing pública, páginas /como-funciona e /privacidade, route handlers no servidor e o app rodando no cliente em /app, para os dados pessoais ficarem no navegador de quem usa. São 194 testes automatizados.
+
+O método do Match Vagas também virou uma skill gratuita publicada: **[Honest Job Match Coach](https://agensi.io/skills/honest-job-match-coach)**, na Agensi — compatibilidade honesta entre currículo e vaga, sem inventar experiência.
 
 **[▶ Testar o Match Vagas](https://match-vagas-tau.vercel.app)**
 
@@ -60,7 +62,7 @@ Aplicação web para buscar oportunidades em 11 fontes públicas, incluindo vaga
 <!-- Digital Store: deixar claro que o frontend partiu de base da Digital College e que cadastro/pedidos/pagamentos são demonstrativos, sem checkout real. -->
 ### 🛍️ Digital Store
 
-Loja virtual demonstrativa integrada de ponta a ponta: o frontend em React consome uma API própria em Node.js e Express (serverless na Vercel), que lê os produtos de um banco MySQL na nuvem (TiDB Cloud) — catálogo conectado à API, com produtos reais vindos do banco.
+Loja virtual demonstrativa integrada de ponta a ponta: o frontend em React consome uma API própria em Node.js e Express (serverless na Vercel), que lê os produtos de um banco MySQL na nuvem (TiDB Cloud) — catálogo conectado à API, com produtos reais vindos do banco. Na API, escrever no catálogo (produtos e categorias) é restrito a administradores definidos por variável de ambiente, e a consulta de perfil exige autenticação: estar cadastrado e logado não dá poder de escrita.
 
 **Aplicação:** [Abrir loja](https://frontend-projeto-scne.vercel.app)
 
@@ -84,6 +86,11 @@ Assistente de builds do Wild Rift feito para ajudar quem está começando no jog
 **Tecnologias:** React, Vite, JavaScript, PWA e Vercel.
 
 *Projeto de fã, sem afiliação com a Riot Games.*
+
+<!-- Migo: projeto em desenvolvimento, ainda sem repositório público; citar como em construção, sem link de código. -->
+### 🌱 Migo *(em desenvolvimento)*
+
+Companheiro digital adulto em construção: conversa, memória estruturada visível, editável e apagável pela pessoa usuária e um "cérebro" local com traços de personalidade que evoluem com a convivência — tudo no aparelho, sem fingir ser um modelo treinado. Ainda sem repositório público; entra aqui como projeto em desenvolvimento.
 
 <!-- Tecnologias: listar só o que é usado de verdade nos projetos; não inflar a stack. TypeScript e Next.js vêm do Match Vagas, projeto próprio publicado. -->
 ## Tecnologias
