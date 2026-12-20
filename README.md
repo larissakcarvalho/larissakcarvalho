@@ -42,14 +42,16 @@ Minha primeira oportunidade como desenvolvedora Full Stack Júnior, estágio em 
 - 🎓 **Formação Intensiva em Desenvolvimento Web Full-Stack** — Projeto Geração Tech 4.0/IEL-CE, 192h (concluída em 2026)
 - 🎓 **Google IT Support Professional Certificate** — Certificado Profissional de Suporte de TI do Google, via Coursera (concluído em novembro de 2026)
 - 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** — Estácio, EAD (em curso, início em agosto de 2025, previsão de conclusão em julho de 2028)
+- 📚 **AWS Cloud Practitioner Essentials** — AWS Skill Builder (em andamento, ainda não concluído)
+- 📚 **Sprint Processos Seletivos em Tech** — PrograMaria (inscrita, em andamento)
 
 <!-- Projetos em destaque: cada projeto segue o mesmo padrão — descrição, link para testar, código-fonte e tecnologias — para facilitar a leitura de recrutadores. -->
 ## Projetos em destaque
 
-<!-- Match Vagas: projeto próprio em TypeScript ponta a ponta com Next.js 16 (App Router); o número de fontes (11), de testes (157) e as rotas públicas devem acompanhar o app se mudarem. -->
+<!-- Match Vagas: projeto próprio em TypeScript ponta a ponta com Next.js 16 (App Router); o número de fontes (14), de empresas (24), de testes (194) e as rotas públicas devem acompanhar o app se mudarem. -->
 ### 🔎 Match Vagas
 
-Aplicação web para buscar oportunidades em 11 fontes públicas, incluindo vagas brasileiras da Adzuna, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil — com currículo anexado, ranking por compatibilidade, tags de busca geradas do currículo, plano de estudos, carta de apresentação e acessibilidade para todos os tipos de deficiência. Migrei o projeto para TypeScript de ponta a ponta com Next.js 16 (App Router): landing pública, páginas /como-funciona e /privacidade, route handlers no servidor e o app rodando no cliente em /app, para os dados pessoais ficarem no navegador de quem usa. São 157 testes automatizados.
+Aplicação web para buscar oportunidades em 14 fontes, incluindo as páginas oficiais de carreiras de 24 empresas brasileiras, vagas brasileiras da Adzuna e projetos freelance do 99Freelas e do Guru, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil — com currículo anexado, ranking por compatibilidade, tags de busca geradas do currículo, plano de estudos, carta de apresentação e acessibilidade para todos os tipos de deficiência. Migrei o projeto para TypeScript de ponta a ponta com Next.js 16 (App Router): landing pública, páginas /como-funciona e /privacidade, route handlers no servidor e o app rodando no cliente em /app, para os dados pessoais ficarem no navegador de quem usa. São 194 testes automatizados, com IA local rodando no navegador de quem usa (opcional, sem enviar o currículo para servidor). O método de compatibilidade explicado também virou a skill gratuita [Honest Job Match Coach](https://www.agensi.io/skills/honest-job-match-coach), publicada na Agensi.
 
 **[▶ Testar o Match Vagas](https://match-vagas-tau.vercel.app)**
 
@@ -70,7 +72,7 @@ Loja virtual demonstrativa integrada de ponta a ponta: o frontend em React conso
 
 **Tecnologias:** React, Vite, JavaScript, Node.js, Express, MySQL (TiDB Cloud), Sequelize, Swagger e Vercel.
 
-**Minha contribuição:** O frontend partiu de um projeto-base da Digital College. Desenvolvi a aplicação da loja, a navegação e o catálogo responsivos, a API REST e a integração completa entre frontend, API e banco de dados na nuvem (deploy serverless, variáveis de ambiente, conexão segura com TLS, migrations e seed). Cadastro, pedidos e pagamentos são demonstrativos; não há checkout real.
+**Minha contribuição:** O frontend partiu de um projeto-base da Digital College. Desenvolvi a aplicação da loja, a navegação e o catálogo responsivos, a API REST e a integração completa entre frontend, API e banco de dados na nuvem (deploy serverless, variáveis de ambiente, conexão segura com TLS, migrations e seed). Cadastro, pedidos e pagamentos são demonstrativos; não há checkout real. Depois de uma auditoria de segurança, a escrita do catálogo ficou restrita a administradores, com limite de tentativas em login e cadastro.
 
 <!-- BuildCerta WR: projeto de fã, sem afiliação com a Riot Games; manter esse aviso sempre visível. -->
 ### 🛡️ BuildCerta WR
