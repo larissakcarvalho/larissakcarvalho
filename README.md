@@ -8,7 +8,7 @@
 
 Crio aplicações web completas, da interface à integração com APIs.
 
-[Portfólio](https://muse.ai/s/site-portfolio-pessoal-xmxe6xwxaxixg8emxo/tltco81BxSHwxtWLnH7hP29PLrcnF0A7_-RHNXl0rl8) · [Projetos](#projetos-em-destaque) · [LinkedIn](https://www.linkedin.com/in/larissa-carvalho-b77b4a1a2) · [Instagram](https://instagram.com/dev.larissakcarvalho) · [Contato](mailto:larissak.decarvalho@gmail.com)
+[Portfólio](https://larissakcarvalho.github.io/portfolio/) · [Projetos](#projetos-em-destaque) · [LinkedIn](https://www.linkedin.com/in/larissa-carvalho-b77b4a1a2) · [Instagram](https://instagram.com/dev.larissakcarvalho) · [Contato](mailto:larissak.decarvalho@gmail.com)
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -111,6 +111,6 @@ Tenho interesse em oportunidades, freelas e boas ideias de projeto.
 
 © 2026 Larissa Carvalho · Jaguaruana/CE
 
-[GitHub](https://github.com/larissakcarvalho) · [LinkedIn](https://www.linkedin.com/in/larissa-carvalho-b77b4a1a2) · [Instagram](https://instagram.com/dev.larissakcarvalho) · [E-mail](mailto:larissak.decarvalho@gmail.com) · [Portfólio](https://muse.ai/s/site-portfolio-pessoal-xmxe6xwxaxixg8emxo/tltco81BxSHwxtWLnH7hP29PLrcnF0A7_-RHNXl0rl8)
+[GitHub](https://github.com/larissakcarvalho) · [LinkedIn](https://www.linkedin.com/in/larissa-carvalho-b77b4a1a2) · [Instagram](https://instagram.com/dev.larissakcarvalho) · [E-mail](mailto:larissak.decarvalho@gmail.com) · [Portfólio](https://larissakcarvalho.github.io/portfolio/)
 
 </div>
