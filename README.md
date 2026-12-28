@@ -10,13 +10,13 @@ Crio aplicações web completas, da interface à integração com APIs.
 
 [Portfólio](https://larissakcarvalho.github.io/portfolio/) · [Projetos](#projetos-em-destaque) · [LinkedIn](https://www.linkedin.com/in/larissa-carvalho-b77b4a1a2) · [Instagram](https://instagram.com/dev.larissakcarvalho) · [Contato](mailto:larissak.decarvalho@gmail.com)
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Tecnologia React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tecnologia TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tecnologia Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tecnologia Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Tecnologia JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tecnologia MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Tecnologia Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
@@ -48,16 +48,27 @@ Minha primeira oportunidade como desenvolvedora Full Stack Júnior, estágio em 
 <!-- Projetos em destaque: cada projeto segue o mesmo padrão — descrição, link para testar, código-fonte e tecnologias — para facilitar a leitura de recrutadores. -->
 ## Projetos em destaque
 
-<!-- Match Vagas: projeto próprio em TypeScript ponta a ponta com Next.js 16 (App Router); o número de fontes (14), de empresas (24), de testes (194) e as rotas públicas devem acompanhar o app se mudarem. -->
+<!-- Match Vagas: projeto próprio em TypeScript ponta a ponta com Next.js 16 (App Router); o número de fontes (14), de empresas (24), de testes (202) e as rotas públicas devem acompanhar o app se mudarem. -->
 ### 🔎 Match Vagas
 
-Aplicação web para buscar oportunidades em 14 fontes, incluindo as páginas oficiais de carreiras de 24 empresas brasileiras, vagas brasileiras da Adzuna e projetos freelance do 99Freelas e do Guru, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil — com currículo anexado, ranking por compatibilidade, tags de busca geradas do currículo, plano de estudos, carta de apresentação e acessibilidade para todos os tipos de deficiência. Migrei o projeto para TypeScript de ponta a ponta com Next.js 16 (App Router): landing pública, páginas /como-funciona e /privacidade, route handlers no servidor e o app rodando no cliente em /app, para os dados pessoais ficarem no navegador de quem usa. São 194 testes automatizados, com IA local rodando no navegador de quem usa (opcional, sem enviar o currículo para servidor). O método de compatibilidade explicado também virou a skill gratuita [Honest Job Match Coach](https://www.agensi.io/skills/honest-job-match-coach), publicada na Agensi.
+Aplicação web para buscar oportunidades em 14 fontes, incluindo as páginas oficiais de carreiras de 24 empresas brasileiras, vagas brasileiras da Adzuna e projetos freelance do 99Freelas e do Guru, acompanhar candidaturas e ver a compatibilidade de cada vaga com o meu perfil — com currículo anexado, ranking por compatibilidade, tags de busca geradas do currículo, plano de estudos, carta de apresentação e acessibilidade para todos os tipos de deficiência. Migrei o projeto para TypeScript de ponta a ponta com Next.js 16 (App Router): landing pública, páginas /como-funciona e /privacidade, route handlers no servidor e o app rodando no cliente em /app, para os dados pessoais ficarem no navegador de quem usa. São 202 testes automatizados, com IA local rodando no navegador de quem usa (opcional, sem enviar o currículo para servidor). O método de compatibilidade explicado também virou a skill gratuita [Honest Job Match Coach](https://www.agensi.io/skills/honest-job-match-coach), publicada na Agensi.
 
 **[▶ Testar o Match Vagas](https://match-vagas-tau.vercel.app)**
 
 **Código-fonte:** [Acessar projeto](https://github.com/larissakcarvalho/match-vagas)
 
 **Tecnologias:** Next.js 16 (App Router), React, TypeScript, route handlers e Vercel.
+
+<!-- Dá pra Fazer: receitas a partir dos ingredientes que a pessoa já tem em casa; manter links do app publicado e do código. -->
+### 🍳 Dá pra Fazer
+
+Aplicação para montar receitas rápidas a partir dos ingredientes que você já tem em casa: marque o que tem na geladeira e na despensa e veja o que dá para fazer, com filtros por refeição e restrições alimentares, entrada por busca e por voz e uso pensado para o celular.
+
+**[▶ Abrir o Dá pra Fazer](https://da-pra-fazer-two.vercel.app)**
+
+**Código-fonte:** [Acessar projeto](https://github.com/larissakcarvalho/da-pra-fazer)
+
+**Tecnologias:** TypeScript e Vercel (PWA).
 
 <!-- Digital Store: deixar claro que o frontend partiu de base da Digital College e que cadastro/pedidos/pagamentos são demonstrativos, sem checkout real. -->
 ### 🛍️ Digital Store
@@ -77,7 +88,7 @@ Loja virtual demonstrativa integrada de ponta a ponta: o frontend em React conso
 <!-- BuildCerta WR: projeto de fã, sem afiliação com a Riot Games; manter esse aviso sempre visível. -->
 ### 🛡️ BuildCerta WR
 
-Assistente de builds do Wild Rift feito para ajudar quem está começando no jogo: escolha seu campeão, a rota, as equipes 5v5 e o modo de jogo (Normal, Ranqueada com sugestão de ban e ARAM com fluxo próprio) e receba a ordem de compra explicada em linguagem simples. São 144 campeões e todas as rotas, com tutorial de Rotas para quem está aprendendo onde cada função joga, retratos e ícones oficiais, preços dos itens, modo rápido, glossário para iniciantes, favoritos, compartilhamento de build e leitura de print da tela de carregamento — PWA que funciona offline, acessível, com dados versionados por patch e 87 testes automatizados.
+Assistente de builds do Wild Rift feito para ajudar quem está começando no jogo: escolha seu campeão, a rota, as equipes 5v5 e o modo de jogo (Normal, Ranqueada com sugestão de ban e ARAM com fluxo próprio) e receba a ordem de compra explicada em linguagem simples. São 144 campeões e todas as rotas, com tutorial de Rotas para quem está aprendendo onde cada função joga, retratos e ícones oficiais, preços dos itens, modo rápido, glossário para iniciantes, favoritos, compartilhamento de build e leitura de print da tela de carregamento — PWA que funciona offline, acessível, com dados versionados por patch e 111 testes automatizados.
 
 **[▶ Abrir o BuildCerta WR](https://buildcerta-wr.vercel.app)**
 
